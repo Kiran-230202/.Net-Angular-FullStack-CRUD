@@ -1,0 +1,208 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Angular\\New folder\\Crud2.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|d:\\angular\\new folder\\crud2.0\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|d:\\angular\\new folder\\crud2.0\\entity\\citizenentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|solutionrelative:entity\\citizenentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|d:\\angular\\new folder\\crud2.0\\entity\\stateentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|solutionrelative:entity\\stateentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|d:\\angular\\new folder\\crud2.0\\entity\\cityentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|solutionrelative:entity\\cityentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|d:\\angular\\new folder\\crud2.0\\entity\\countryentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|solutionrelative:entity\\countryentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|d:\\angular\\new folder\\crud2.0\\business\\countrybusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|solutionrelative:business\\countrybusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|d:\\angular\\new folder\\crud2.0\\repository\\icitizenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|solutionrelative:repository\\icitizenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|d:\\angular\\new folder\\crud2.0\\business\\statebusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|solutionrelative:business\\statebusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|d:\\angular\\new folder\\crud2.0\\business\\citybusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|solutionrelative:business\\citybusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|d:\\angular\\new folder\\crud2.0\\business\\citizenbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}|Crud2.0.csproj|solutionrelative:business\\citizenbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Angular\\New folder\\Crud2.0\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Angular\\New folder\\Crud2.0\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-03T06:00:28.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICitizenRepository.cs",
+              "DocumentMoniker": "D:\\Angular\\New folder\\Crud2.0\\Repository\\ICitizenRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\ICitizenRepository.cs",
+              "ToolTip": "D:\\Angular\\New folder\\Crud2.0\\Repository\\ICitizenRepository.cs",
+              "RelativeToolTip": "Repository\\ICitizenRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T05:23:55.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StateBusiness.cs",
+              "DocumentMoniker": "D:\\Angular\\New folder\\Crud2.0\\Business\\StateBusiness.cs",
+              "RelativeDocumentMoniker": "Business\\StateBusiness.cs",
+              "ToolTip": "D:\\Angular\\New folder\\Crud2.0\\Business\\StateBusiness.cs",
+              "RelativeToolTip": "Business\\StateBusiness.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:54:28.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CountryBusiness.cs",
+              "DocumentMoniker": "D:\\Angular\\New folder\\Crud2.0\\Business\\CountryBusiness.cs",
+              "RelativeDocumentMoniker": "Business\\CountryBusiness.cs",
+              "ToolTip": "D:\\Angular\\New folder\\Crud2.0\\Business\\CountryBusiness.cs",
+              "RelativeToolTip": "Business\\CountryBusiness.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:54:22.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CityBusiness.cs",
+              "DocumentMoniker": "D:\\Angular\\New folder\\Crud2.0\\Business\\CityBusiness.cs",
+              "RelativeDocumentMoniker": "Business\\CityBusiness.cs",
+              "ToolTip": "D:\\Angular\\New folder\\Crud2.0\\Business\\CityBusiness.cs",
+              "RelativeToolTip": "Business\\CityBusiness.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:54:10.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CitizenBusiness.cs",
+              "DocumentMoniker": "D:\\Angular\\New folder\\Crud2.0\\Business\\CitizenBusiness.cs",
+              "RelativeDocumentMoniker": "Business\\CitizenBusiness.cs",
+              "ToolTip": "D:\\Angular\\New folder\\Crud2.0\\Business\\CitizenBusiness.cs",
+              "RelativeToolTip": "Business\\CitizenBusiness.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAgwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:54:01.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StateEntity.cs",
+              "DocumentMoniker": "D:\\Angular\\New folder\\Crud2.0\\Entity\\StateEntity.cs",
+              "RelativeDocumentMoniker": "Entity\\StateEntity.cs",
+              "ToolTip": "D:\\Angular\\New folder\\Crud2.0\\Entity\\StateEntity.cs",
+              "RelativeToolTip": "Entity\\StateEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:53:46.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CountryEntity.cs",
+              "DocumentMoniker": "D:\\Angular\\New folder\\Crud2.0\\Entity\\CountryEntity.cs",
+              "RelativeDocumentMoniker": "Entity\\CountryEntity.cs",
+              "ToolTip": "D:\\Angular\\New folder\\Crud2.0\\Entity\\CountryEntity.cs",
+              "RelativeToolTip": "Entity\\CountryEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:53:39.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CityEntity.cs",
+              "DocumentMoniker": "D:\\Angular\\New folder\\Crud2.0\\Entity\\CityEntity.cs",
+              "RelativeDocumentMoniker": "Entity\\CityEntity.cs",
+              "ToolTip": "D:\\Angular\\New folder\\Crud2.0\\Entity\\CityEntity.cs*",
+              "RelativeToolTip": "Entity\\CityEntity.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:53:34.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CitizenEntity.cs",
+              "DocumentMoniker": "D:\\Angular\\New folder\\Crud2.0\\Entity\\CitizenEntity.cs",
+              "RelativeDocumentMoniker": "Entity\\CitizenEntity.cs",
+              "ToolTip": "D:\\Angular\\New folder\\Crud2.0\\Entity\\CitizenEntity.cs",
+              "RelativeToolTip": "Entity\\CitizenEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:53:26.146Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1563,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

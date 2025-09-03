@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crud2.0", "Crud2.0.csproj", "{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "Crude2.0.SQL", "..\Crude2.0.SQL\Crude2.0.SQL.sqlproj", "{5B1E1C4C-3BC3-4A3E-9017-527625752258}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1C67DD0-FF81-4F39-A86F-A6E01E8BAE09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B1E1C4C-3BC3-4A3E-9017-527625752258}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B1E1C4C-3BC3-4A3E-9017-527625752258}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B1E1C4C-3BC3-4A3E-9017-527625752258}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{5B1E1C4C-3BC3-4A3E-9017-527625752258}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B1E1C4C-3BC3-4A3E-9017-527625752258}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B1E1C4C-3BC3-4A3E-9017-527625752258}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8F9420DF-0204-435E-BFAC-077FEA6507F3}
+	EndGlobalSection
+EndGlobal

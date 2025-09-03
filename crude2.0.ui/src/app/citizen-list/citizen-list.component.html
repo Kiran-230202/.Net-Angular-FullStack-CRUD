@@ -1,0 +1,50 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-12 d-flex justify-content-between">
+            <h1>Citizen List</h1>
+            <p class="mt-2">
+            <button class="btn btn-primary" (click)="add()">Add</button>
+            </p>
+        </div>
+    </div>
+    <div class="row mx-auto">
+        <div class="col-md-12">
+            <table class="table border table-bordered table-hover">
+                <thead class="table-danger">
+                    <tr>
+                        <th scope="col">FirstName</th>
+                        <th scope="col">LastName</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">CountryName</th>
+                        <th scope="col">StateName</th>
+                        <th scope="col">CityName</th>
+                        <th scope="col">Gender</th>
+                        <th scope="col">Phone</th>
+                        <th scope="col">DOB</th>
+                        <th scope="col">PostalCode</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let citizen of citizens.citizens ">
+                        <td>{{citizen.firstName}}</td>
+                        <td>{{citizen.lastName}}</td>
+                        <td>{{citizen.email}}</td>
+                        <td>{{citizen.countryName}}</td>
+                        <td>{{citizen.stateName}}</td>
+                        <td>{{citizen.cityName}}</td>
+                        <td>{{citizen.genderValue}}</td>
+                        <td>{{citizen.phone}}</td>
+                        <td>{{citizen.dob|date}}</td>
+                        <td>{{citizen.postalCode}}</td>
+                        <td>
+                            <button class="btn btn-primary me-2" (click)="edit(citizen.id)">Edit</button>
+                            <button class="btn btn-danger me-2" (click)="delete(citizen.id)">Delete</button>
+                            <button class="btn btn-info" (click)="view(citizen.id)">View</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

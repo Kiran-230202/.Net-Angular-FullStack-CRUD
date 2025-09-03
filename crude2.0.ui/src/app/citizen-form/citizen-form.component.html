@@ -1,0 +1,75 @@
+<div class="container">
+    <h1 class="mt-2 text-center" [ngClass]="{ 'text-danger': isEdit, 'text-primary': !isEdit }">
+        {{ isEdit ? 'Update Citizen' : 'Add Citizen' }}
+    </h1>
+    <div class="row mx-auto">
+        <div class="col">
+                <div class="mb-3">
+                    <label for="exampleInputFirstName" class="form-label">Firs Name</label>
+                    <input type="text" class="form-control" id="exampleInputFirstName"
+                        [(ngModel)]="citizenModel.firstName" name="firstName" required>
+                </div>
+                <div class="mb-3">
+                    <label for="exampleInputLastName" class="form-label">Last Name</label>
+                    <input type="text" class="form-control" id="exampleInputLastName"
+                        [(ngModel)]="citizenModel.lastName" name="lastName" required>
+                </div>
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                        [(ngModel)]="citizenModel.email" name="email" required>
+                </div>
+                <div class="mb-3">
+                    <select class="form-select" aria-label="Default select example" [(ngModel)]="citizenModel.countryId"
+                        name="countryId" (change)="onCountryChange(citizenModel.countryId)">
+                        <option [ngValue]="0">Select Country</option>
+                        <option *ngFor="let country of citizenListModel.countries" [value]="country.id">{{country.name}}
+                        </option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <select class="form-select" aria-label="Default select example" [(ngModel)]="citizenModel.stateId"
+                        name="stateId" (change)="onStateChange(citizenModel.stateId)">
+                        <option [ngValue]="0">Select State</option>
+                        <option *ngFor="let state of citizenListModel.states" [value]="state.id">{{state.name}}</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <select class="form-select" aria-label="Default select example" [(ngModel)]="citizenModel.cityId"
+                        name="cityId">
+                        <option [ngValue]="0">Select City</option>
+                        <option *ngFor="let city of citizenListModel.cities" [value]="city.id">{{city.name}}</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" [value]="true" id="genderMale"
+                            [(ngModel)]="citizenModel.gender" name="gender" />
+                        <label class="form-check-label" for="genderMale">Male</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" [value]="false" id="genderFemale"
+                            [(ngModel)]="citizenModel.gender" name="gender" />
+                        <label class="form-check-label" for="genderFemale">Female</label>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="ExamplePhone" class="form-label">Phone</label>
+                    <input type="text" class="form-control" id="ExamplePhone" [(ngModel)]="citizenModel.phone"
+                        name="phone" maxlength="11" required>
+                </div>
+                <div class="mb-3">
+                    <label for="ExampleDate" class="form-label">Date Of Birth</label>
+                    <input type="date" class="form-control" id="ExampleDate" [(ngModel)]="citizenModel.dob" name="dob" required>
+                </div>
+                <div class="mb-3">
+                    <label for="ExamplePostalCode" class="form-label">Postal Code</label>
+                    <input type="text" class="form-control" id="ExamplePostalCode" [(ngModel)]="citizenModel.postalCode"
+                        name="postalCode" maxlength="6" required>
+                </div>
+                <button type="submit" class="btn btn-primary me-2" (click)="save()" [ngClass]="{'d-none': isView}">Submit</button>
+                <button type="submit" class="btn btn-danger" (click)="cancel()">Cancel</button>
+        </div>
+    </div>
+</div>
